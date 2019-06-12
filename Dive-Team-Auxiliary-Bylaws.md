@@ -1,6 +1,4 @@
-# Design Team Auxiliary Bylaws
 ### These Bylaws and Mission Statement adopted this 5th day of May, A.D. 2012
-
 
 ## Mission Statement
 The Dive Team Non-Profit is organized exclusively for charitable purposes, said purposes being as set forth in said Bylaws.  The Dive Team Non-Profit (herein after identified by “DTN-P”) mission is to function solely as the fund-raising and support assistance organization for the benefit of the St. Clair County Dive Team (herein after identified by “SCCDT”). The DTN-P  is organized exclusively for non-profit charitable purposes, and shall remain so forever.  The DTN-P shall exercise no control over the activities of the SCCDT nor have any influence over leadership or individual members of the SCCDT. 
